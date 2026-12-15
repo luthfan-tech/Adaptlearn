@@ -131,7 +131,7 @@ The system uses learner feedback to update format preferences and question respo
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone [https://github.com/luthfan-tech/Adaptlearn.git](https://github.com/luthfan-tech/Adaptlearn.git)
+git clone https://github.com/luthfan-tech/Adaptlearn.git
 cd Adaptlearn
 ```
 
@@ -148,7 +148,7 @@ source .venv/bin/activate
 
 ```powershell
 python -m venv .venv
-..venvScriptsActivate.ps1
+.venv\Scripts\Activate.ps1
 ```
 
 ### 3️⃣ Install Dependencies
